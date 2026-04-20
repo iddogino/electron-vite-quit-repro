@@ -1,0 +1,13 @@
+{
+  "name": "electron-vite-quit-repro",
+  "version": "1.0.0",
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "direct": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^41.1.0",
+    "electron-vite": "^5.0.0"
+  }
+}
